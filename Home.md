@@ -1,4 +1,6 @@
-Welcome to the database of [www.nsa-observer.net](http://www.nsa-observer.net). A [mailing-list](https://laquadrature.net/cgi-bin/mailman/listinfo/nsaobserver) is available.
+Welcome to the database of [www.nsa-observer.net](http://www.nsa-observer.net), You can download and reuse freely our database in [JSON](https://www.nsa-observer.net/export/json) or in [WIKI](https://www.nsa-observer.net/export/wiki) format.
+
+ A [mailing-list](https://laquadrature.net/cgi-bin/mailman/listinfo/nsaobserver) is available.
 
 
 **IMPORTANT**: 
