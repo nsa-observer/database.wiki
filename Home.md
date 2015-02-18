@@ -47,10 +47,12 @@ A program is a technical solution of some sort (ex: a  database,  satellite coll
 For a `program` **Category**
 
 * `Collect` : A collection program attempts to retrieve signal by any mean necessary (either global or local)
-* `Process` : Such a program receives raw data (think packets), attempts to read     from  it  and stores this information in a database
-* `Database` : Stores data for later use
-* `Target` : Once  the processed signal is stored, targeting allows the analyst to find new targets
-* `Attack` : Once a target is found, it is attacked in order to collect more informations
+* `process` : Such a program receives raw data (think packets), attempts to read     from  it  and stores this information in a database
+* `database` : Stores data for later use
+* `target` : Once  the processed signal is stored, targeting allows the analyst to find new targets
+* `attack` : Once a target is found, it is attacked in order to collect more informations
+* **ECI**           
+* **agence**           Name of spy agence
 
 For an **attack vector** Category An attack vector is any kind of attack tool, software (ex: trojan) or hardware (ex: USB bug).
 
