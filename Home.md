@@ -30,23 +30,25 @@ Welcome to the database of [www.nsa-observer.net](http://www.nsa-observer.net). 
 
 ###=== NAME ===
 
-ex: === PRISM === always in CAPSLOCK
+ex: `=== PRISM ===` always in CAPSLOCK
 
 ###""Alias"" :
 
 ex:  `[[US-3354]]` for COBALTFALCON, or `[[XKS]]` for XKEYSCORE
 
-**""Short Description"" :**  
+###""Short Description"" :
 
-**""Category"" :** `program` OR `attack vector` (see Family)
+###""Category"" :
+
+`program` OR `attack vector` (see `Family`)
 
 A program is a technical solution of some sort (ex: a  database,  satellite collection, etc.) or a group of programs.
 
-**""Family"" :**
+###""Family"" :
 
 For a `program` **Category**
 
-* `Collect` : A collection program attempts to retrieve signal by any mean necessary (either global or local)
+* `collect` : A collection program attempts to retrieve signal by any mean necessary (either global or local)
 * `process` : Such a program receives raw data (think packets), attempts to read     from  it  and stores this information in a database
 * `database` : Stores data for later use
 * `target` : Once  the processed signal is stored, targeting allows the analyst to find new targets
@@ -54,20 +56,33 @@ For a `program` **Category**
 *  `ECI` : Extremely Compartimented Information
 * `agence` : Name of spy agence
 
-For an **attack vector** Category An attack vector is any kind of attack tool, software (ex: trojan) or hardware (ex: USB bug).
+For an `attack vector` **Category** (an attack vector is any kind of attack tool, software (ex: trojan) or hardware (ex: USB bug)).
 
 * `software` : Any bytecode executed on an target computer (ex: Trojan, keylogger, etc.)
 * `hardware` : Any physical  deployed in target environment (ex: USB or video cable implant)
 * `network` : Any network operation executed on target network traffic (ex: packets manipulation, stream injection)
 
+### ""Related items""
+
 **""Related items"" :** list of related items, separated by whitespaces, between [[ ]] (see "example")
 **""Related items (parents)"" :** its parent if it's a sub-program --> *ONLY* if it is *directly*  under (n+1) above it                                               
-**""Related items (children)"" :**  its child(ren)  --> *ONLY* if it is directly beneath (n-1) it                                                
-**""Compartments"" :**  `[[TOP SECRET]]` `[[SI]]` `[[REL TO USA]]` `[[FVEY]]`
+**""Related items (children)"" :**  its child(ren)  --> *ONLY* if it is directly beneath (n-1) it 
+
+
+### **""Compartments"" :
+
+`[[TOP SECRET]]` `[[SI]]` `[[REL TO USA]]` `[[FVEY]]`
 You can check [electrospaces.blogspot](http://electrospaces.blogspot.fr/2013/09/the-us-classification-system.html) for a list.
-**""Agency"" :** ex `[[NSA]]`
-**""Status"" :** either active|inactive|unknown  (unknown si vous ne savez pas.)
-**""Links"":**
+
+###""Agency"" :
+
+ex `[[NSA]]`
+
+### ""Status"" :
+
+either active|inactive|unknown  (unknown si vous ne savez pas.)
+
+###""Links"":**
 
 Exemple : 
 ```
