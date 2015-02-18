@@ -1,4 +1,4 @@
-Welcome to the database of [www.nsa-observer.net](http://www.nsa-observer.net), You can download and reuse freely our database in [JSON](https://www.nsa-observer.net/export/json) or in [WIKI](https://www.nsa-observer.net/export/wiki) format. If you want to talk with someone, a [mailing-list](https://laquadrature.net/cgi-bin/mailman/listinfo/nsaobserver) is available.
+Welcome to the database of [www.nsa-observer.net](http://www.nsa-observer.net), You can download and reuse freely our database in [JSON](https://www.nsa-observer.net/export/json) or in [WIKI](https://www.nsa-observer.net/export/wiki) format. If you want to talk with someone, a [mailing-list](https://laquadrature.net/cgi-bin/mailman/listinfo/nsaobserver) is available and you can join us on IRC (`irc.freenode.org` - `#lqdn-nsa`).
 
 **IMPORTANT**: 
 * if you note a problem, an item or a feature missing, you can tell us [here](https://github.com/nsa-observer/database/issues).
