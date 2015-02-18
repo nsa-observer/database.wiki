@@ -64,9 +64,9 @@ For an `attack vector` **Category** (an attack vector is any kind of attack tool
 
 ### ""Related items""
 
-**""Related items"" :** list of related items, separated by whitespaces, between [[ ]] (see "example")
-**""Related items (parents)"" :** its parent if it's a sub-program --> *ONLY* if it is *directly*  under (n+1) above it                                               
-**""Related items (children)"" :**  its child(ren)  --> *ONLY* if it is directly beneath (n-1) it 
+* **""Related items"" :** list of related items, separated by whitespaces, between [[ ]] (see "example")
+* **""Related items (parents)"" :** its parent if it's a sub-program --> *ONLY* if it is *directly*  under (n+1) above it                                               
+* **""Related items (children)"" :**  its child(ren)  --> *ONLY* if it is directly beneath (n-1) it 
 
 
 ### **""Compartments"" :
