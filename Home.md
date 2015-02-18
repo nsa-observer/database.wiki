@@ -52,8 +52,7 @@ For a `program` **Category**
 * `database` : Stores data for later use
 * `target` : Once  the processed signal is stored, targeting allows the analyst to find new targets
 * `attack` : Once a target is found, it is attacked in order to collect more informations
-*  `ECI` : Extremely Compartimented Information
-* `agence` : Name of spy agence
+* `agence` : define an agence, see `[[ALPHA]]` ([link](https://www.nsa-observer.net/category/five%20eyes/family/agence/name/GCHQ) - alias for the GCHQ, or `TAO`, a [NSA's department](https://www.nsa-observer.net/category/compartment/family/agence/name/TAO))
 
 For an `attack vector` **Category** (an attack vector is any kind of attack tool, software (ex: trojan) or hardware (ex: USB bug)).
 
@@ -70,7 +69,7 @@ For an `attack vector` **Category** (an attack vector is any kind of attack tool
 
 ### ""Compartments"" :
 
-`[[TOP SECRET]]` `[[SI]]` `[[REL TO USA]]` `[[FVEY]]`
+`[[TOP SECRET]]` `[[SI]]` `[[REL TO USA]]` `[[FVEY]]` `[[ECI]]`
 You can check [electrospaces.blogspot](http://electrospaces.blogspot.fr/2013/09/the-us-classification-system.html) for a list.
 
 ###""Agency"" :
