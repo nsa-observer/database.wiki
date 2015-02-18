@@ -1,7 +1,4 @@
-Welcome to the database of [www.nsa-observer.net](http://www.nsa-observer.net), You can download and reuse freely our database in [JSON](https://www.nsa-observer.net/export/json) or in [WIKI](https://www.nsa-observer.net/export/wiki) format.
-
- A [mailing-list](https://laquadrature.net/cgi-bin/mailman/listinfo/nsaobserver) is available.
-
+Welcome to the database of [www.nsa-observer.net](http://www.nsa-observer.net), You can download and reuse freely our database in [JSON](https://www.nsa-observer.net/export/json) or in [WIKI](https://www.nsa-observer.net/export/wiki) format. If you want to talk with someone, a [mailing-list](https://laquadrature.net/cgi-bin/mailman/listinfo/nsaobserver) is available.
 
 **IMPORTANT**: 
 * if you note a problem, an item or a feature missing, you can tell us [here](https://github.com/nsa-observer/database/issues).
@@ -71,28 +68,31 @@ For an `attack vector` **Category** (an attack vector is any kind of attack tool
 * **""Related items (children)"" :**  its child(ren)  --> *ONLY* if it is directly beneath (n-1) it 
 
 
-### **""Compartments"" :
+### ""Compartments"" :
 
 `[[TOP SECRET]]` `[[SI]]` `[[REL TO USA]]` `[[FVEY]]`
 You can check [electrospaces.blogspot](http://electrospaces.blogspot.fr/2013/09/the-us-classification-system.html) for a list.
 
 ###""Agency"" :
 
-ex `[[NSA]]`
+ex `[[NSA]]`, or `[[GCHQ]]`
+
+###""Tags""
+
+For a tags' list, you can check at the bottom of the [website](https://www.nsa-observer.net/). By convention, the tags are never in capsize.
+
+ex: `skype`, `dni`, `malware`
 
 ### ""Status"" :
 
 either active|inactive|unknown  (unknown si vous ne savez pas.)
 
-###""Links"":**
+###""Links"":
 
 Exemple : 
 ```
-* [ | ]* 
 * [http://wikipedia|Wikipedia]
 * [http://src|Source PDF/document]
 * [http://etc|More]
 ```
-## TAGS
 
-For a list of the tags, you can check at the bottom of the website: https://www.nsa-observer.net/
