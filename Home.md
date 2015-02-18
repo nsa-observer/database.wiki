@@ -51,7 +51,7 @@ For a `program` **Category**
 * `database` : Stores data for later use
 * `target` : Once  the processed signal is stored, targeting allows the analyst to find new targets
 * `attack` : Once a target is found, it is attacked in order to collect more informations
-*  `ECI`           
+*  `ECI` : Extremely Compartimented Information
 * `agence` : Name of spy agence
 
 For an **attack vector** Category An attack vector is any kind of attack tool, software (ex: trojan) or hardware (ex: USB bug).
