@@ -2,7 +2,7 @@ Welcome to the database of [www.nsa-observer.net](http://www.nsa-observer.net). 
 
 
 **IMPORTANT**: 
-* if you note a problem, an item or a feature missing, you can tell us here: [nsa-observer/issues](https://github.com/nsa-observer/database/issues)
+* if you note a problem, an item or a feature missing, you can tell us [here](https://github.com/nsa-observer/database/issues).
 * we recommend to use the tools [nsa.imirhil.fr](https://nsa.imirhil.fr/pages) for a research within ALL the documents (see [nsa-doc-search](https://github.com/nsa-observer/nsa-doc-search) and [documents](https://github.com/nsa-observer/documents) for more informations)
 
 # I want to add an item
